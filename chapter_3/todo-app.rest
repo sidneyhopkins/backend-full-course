@@ -1,0 +1,49 @@
+### GET /
+GET http://localhost:5003
+
+### POST register user post to /auth/register
+POST http://localhost:5003/auth/register
+Content-Type: application/json
+
+{ 
+  "username": "gilgamesh23asdfasdf@gmail.com",
+  "password": "123123123asd"
+}
+
+### POST login user to /auth/login
+POST http://localhost:5003/auth/login
+Content-Type: application/json
+
+{ 
+  "username": "gilgamesh23asdfasdf@gmail.com", 
+  "password": "123123123asd"
+}
+
+### GET /todos (protected)
+GET http://localhost:5003/todos
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0NTI4NTQwLCJleHAiOjE3NjQ2MTQ5NDB9.S51EbEWgOg_e-fBl-f-BhcStqzA2mNQHNJrVNNLj9Nw
+
+### POST to /todos (protected)
+POST http://localhost:5003/todos
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0NTI4NTQwLCJleHAiOjE3NjQ2MTQ5NDB9.S51EbEWgOg_e-fBl-f-BhcStqzA2mNQHNJrVNNLj9Nw
+
+{
+  "task": "Finish coding the projects"
+}
+
+### PUT to /todos/:id (protected)
+PUT http://localhost:5003/todos/2
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0NTI4NTQwLCJleHAiOjE3NjQ2MTQ5NDB9.S51EbEWgOg_e-fBl-f-BhcStqzA2mNQHNJrVNNLj9Nw
+
+{
+  "completed": 1
+}
+
+### DELETE to /todos/id (protected)
+DELETE http://localhost:5003/todos/2
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzY0NTI4NTQwLCJleHAiOjE3NjQ2MTQ5NDB9.S51EbEWgOg_e-fBl-f-BhcStqzA2mNQHNJrVNNLj9Nw
+
